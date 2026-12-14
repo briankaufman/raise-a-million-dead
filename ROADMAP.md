@@ -2,13 +2,12 @@
 
 ## Repository setup
 
-- Publish the selector, Mobile edition, and Desktop placeholder after approval.
-- Verify the published routes and mobile save continuity on the Pages origin.
+- Published and verified the selector, Mobile edition, and initial Desktop route on GitHub Pages.
 
 ## Desktop prototype
 
-- Integrate the owner's prototype when supplied.
-- Review controls, assets, saves, and deployment requirements before assigning its first release version.
+- Integrated the owner's v0.1 prototype with independent Desktop saves and versioning.
+- Verify the Desktop prototype on GitHub Pages when the integration is published.
 
 ## Mobile
 

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Desktop 0.1.0
+
+- Replaced the Desktop placeholder with the owner's v0.1 prototype and updated the edition selector.
+- Isolated Desktop autosave and reset from Mobile progress.
+
+## Repository setup
+
 - Added a root edition selector and repository documentation.
 
 ### Mobile 0.1.0

@@ -10,4 +10,8 @@ The existing save snapshot stores grave state, player position and view, souls, 
 
 ## Raise a Million Dead: Desktop
 
-The owner will supply the desktop prototype. Document its mechanics and controls once it is available.
+The Desktop prototype has a 100-grave Forgotten Graveyard. Players dig, raise skeletons, and spend souls on upgrades and workers.
+
+Use WASD to move, the mouse to look, hold left click to dig, and right click to raise. Tab opens upgrades. With a controller, use the sticks to move and look, RT to dig, LT to raise, Y to open upgrades, A to select, and B to return to play.
+
+Desktop progress autosaves under the `ramd-desktop-v1` localStorage key. The upgrade menu can reset Desktop progress.
